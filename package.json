@@ -18,7 +18,8 @@
   "pnpm": {
     "overrides": {
       "domutils": "^4.1.0",
-      "image-size": "^2.0.3"
+      "image-size": "^2.0.3",
+      "parse5": "8.1.1"
     }
   }
 }
